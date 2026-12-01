@@ -33,28 +33,29 @@ const experiences: ExperienceItem[] = [
     icon: TbCircleNumber1Filled,
     logo: flychamLogo,
     company: "Fly Cham",
-    role: "Front End Developer",
+    role: "Front-End Developer",
     period: "Oct 2025 – Present",
-    location: "On-site",
+    location: "Damascus, Syria · On-site",
     points: [
-      "Building and enhancing the Fly Cham airline website with a focus on booking flows, deals presentation, and responsive UI.",
-      "Developing the careers portal experience, including job search, department exploration, and polished candidate-facing screens.",
-      "Collaborating on-site with product and design to ship production-ready frontend features with consistent branding.",
+      "Develop and maintain customer-facing flight-search, booking, and itinerary workflows using React and Next.js.",
+      "Build reusable UI components and shared interface patterns across the flight-booking platform and Fly Cham Careers recruitment portal.",
+      "Create responsive layouts and interactions for desktop, tablet, and mobile with a consistent booking experience.",
     ],
-    stack: ["React", "TypeScript", "Responsive UI", "REST APIs"],
+    stack: ["React", "Next.js", "TypeScript", "Responsive UI", "REST APIs"],
   },
   {
     icon: TbCircleNumber2Filled,
     logo: presentlyLogo,
-    company: "Presently - Creative Agency",
-    role: "Freelance React Developer",
+    company: "Presently Creative Agency",
+    role: "React Developer (Freelance)",
     period: "Aug 2025 – Sep 2025",
-    location: "Damascus, Syria",
+    location: "Damascus, Syria · Remote",
     points: [
-      "Designed and implemented reusable UI components to ensure consistency across the application.",
-      "Developed responsive user interfaces using React to enhance the overall user experience.",
-      "Actively participated in meetings and retrospectives to ensure timely delivery of features.",
+      "Delivered reusable React UI components to keep visual consistency and reduce repeated implementation across agency apps.",
+      "Built responsive interfaces from client requirements and design specifications in a short-term, fast-paced engagement.",
+      "Translated requested interface changes into maintainable frontend components and deliverables independently.",
     ],
+    stack: ["React", "Responsive UI", "Component Libraries"],
   },
   {
     icon: TbCircleNumber3Filled,
@@ -62,11 +63,11 @@ const experiences: ExperienceItem[] = [
     company: "Logic Development",
     role: "React Developer",
     period: "Mar 2025 – Jul 2025",
-    location: "Damascus, Syria",
+    location: "Damascus, Syria · On-site",
     points: [
-      "Designed and implemented reusable UI components to ensure consistency across the application.",
-      "Integrated RESTful APIs to fetch and display dynamic content in React applications.",
-      "Implemented state management using Zustand for efficient data flow within the application.",
+      "Developed reusable React components and standardized UI patterns across application screens.",
+      "Integrated RESTful APIs to retrieve and display dynamic application data within frontend workflows.",
+      "Implemented Zustand for shared state management and component communication.",
     ],
     stack: [
       "React",
@@ -74,31 +75,27 @@ const experiences: ExperienceItem[] = [
       "Zustand",
       "Material UI",
       "Ant Design",
-      "Slack",
     ],
   },
   {
     icon: TbCircleNumber4Filled,
     logo: TabTabGoLogo,
     company: "TabTabGo",
-    role: "Software Developer",
+    role: "React Developer",
     period: "Feb 2024 – Sep 2024",
-    location: "Dubai, UAE",
+    location: "Dubai, UAE · Remote",
     points: [
-      "Developed responsive user interfaces using React to enhance the overall user experience.",
-      "Collaborated with a team of developers to create and maintain web applications using React components.",
-      "Integrated RESTful APIs to fetch and display dynamic content in React applications.",
-      "Actively participated in sprint planning, stand-up meetings, and retrospectives.",
-      "Conducted code reviews to identify and fix issues.",
+      "Developed responsive React interfaces with attention to usability, consistency, and maintainability.",
+      "Integrated REST APIs to support dynamic content and frontend application workflows.",
+      "Collaborated with a remote development team in sprint planning, stand-ups, and retrospectives.",
+      "Reviewed code to improve implementation quality and consistency.",
     ],
     stack: [
       "React",
-      "React Native",
       "Redux Toolkit",
       "Material UI",
       "Azure",
       "CI/CD",
-      "Clockify",
     ],
   },
   {
@@ -107,11 +104,12 @@ const experiences: ExperienceItem[] = [
     company: "Freelance",
     role: "Software Developer",
     period: "May 2023 – Aug 2023",
-    location: "Damascus, Syria",
+    location: "Damascus, Syria · Remote",
     points: [
-      "Designed and implemented reusable UI components to ensure consistency across the application.",
-      "Implemented state management using Redux for efficient data flow within the application.",
+      "Designed and implemented reusable UI components for consistent application experiences.",
+      "Implemented Redux for efficient application state and data flow.",
     ],
+    stack: ["React", "Redux", "JavaScript"],
   },
 ];
 
@@ -142,7 +140,7 @@ const Experience = () => {
               key={item.company + item.period}
               className="experience__card"
               variants={scaleIn}
-              whileHover={{ y: -4 }}
+              whileHover={{ y: -2 }}
             >
               <div className="experience__timeline-dot">
                 <Icon className="w-5 h-5" />

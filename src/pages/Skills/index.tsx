@@ -1,10 +1,10 @@
 import { TbPointFilled } from "react-icons/tb";
-import { MdOutlineDeveloperMode } from "react-icons/md";
-import { SiCssdesignawards } from "react-icons/si";
+import { MdOutlineDeveloperMode, MdAnalytics, MdManageAccounts } from "react-icons/md";
+import { SiCssdesignawards, SiHyperskill } from "react-icons/si";
 import { RiReactjsLine } from "react-icons/ri";
-import { MdManageAccounts } from "react-icons/md";
 import { IoGitBranch } from "react-icons/io5";
-import { SiHyperskill } from "react-icons/si";
+import { BsRobot } from "react-icons/bs";
+import { FaWpforms } from "react-icons/fa";
 import "./index.css";
 import { motion } from "framer-motion";
 import SectionHeader from "@Components/SectionHeader";
@@ -21,50 +21,89 @@ type SkillGroup = {
 const skillGroups: SkillGroup[] = [
   {
     icon: MdOutlineDeveloperMode,
-    title: "Frontend Development",
-    items: ["React Js", "Next Js", "Typescript", "Html/Css/Javascript", "Vue Js"],
+    title: "Front-End Development",
+    items: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript (ES6+)",
+      "HTML5 / CSS3",
+      "Vue.js",
+    ],
   },
   {
     icon: SiCssdesignawards,
     title: "UI Libraries & Styling",
     items: [
+      "Tailwind CSS",
       "Material UI",
       "Ant Design",
-      "Tailwind CSS",
+      "shadcn/ui",
       "Bootstrap",
       "Framer Motion",
     ],
   },
   {
     icon: RiReactjsLine,
-    title: "React Ecosystem",
+    title: "State & Data",
     items: [
-      "Redux",
       "Zustand",
+      "Redux",
       "React Query",
-      "React Router",
-      "Formik",
-      "React Hook Form",
+      "React Router DOM",
+      "REST API integration",
+    ],
+  },
+  {
+    icon: FaWpforms,
+    title: "Forms & Validation",
+    items: ["React Hook Form", "Formik", "Zod", "Yup"],
+  },
+  {
+    icon: MdAnalytics,
+    title: "Analytics & Tracking",
+    items: [
+      "Google Analytics 4",
+      "Google Tag Manager",
+      "Microsoft Clarity",
+      "Event & conversion tracking",
+    ],
+  },
+  {
+    icon: BsRobot,
+    title: "AI Tools & Tech",
+    items: [
+      "AI-assisted development",
+      "AI coding tools",
+      "Prompt engineering",
+      "AI-powered product workflows",
     ],
   },
   {
     icon: IoGitBranch,
-    title: "Version Control",
-    items: ["Git", "Github", "Gitlab", "CI/CD Pipelines"],
+    title: "Engineering & Tooling",
+    items: ["Git", "GitHub", "GitLab", "Azure", "Jira", "YouTrack", "Slack"],
   },
   {
     icon: MdManageAccounts,
-    title: "Project Management",
-    items: ["Azure", "Jira", "YouTrack", "Slack"],
+    title: "Engineering Practices",
+    items: [
+      "Reusable component architecture",
+      "Responsive design",
+      "Design systems",
+      "Admin dashboards",
+      "Code reviews",
+      "Agile / Scrum",
+    ],
   },
   {
     icon: SiHyperskill,
-    title: "Soft Skills",
+    title: "Additional & Soft Skills",
     items: [
-      "Clean code and architecture",
+      "C++ / Java / PHP / Laravel",
+      "Clean architecture",
       "Problem solving",
-      "Team work",
-      "Communication",
+      "Remote collaboration",
     ],
   },
 ];
@@ -90,7 +129,7 @@ const Skills = () => {
               key={group.title}
               className="skills__backend"
               variants={scaleIn}
-              whileHover={{ y: -6 }}
+              whileHover={{ y: -3 }}
             >
               <div className="skills__icon-container">
                 <Icon className="skills__icon" />

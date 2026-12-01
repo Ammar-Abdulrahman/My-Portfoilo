@@ -21,12 +21,12 @@
     "switchToEnglish": "EN"
   },
   "banner": {
-    "eyebrow": "Software Engineer · Front End",
+    "eyebrow": "Front-End Engineer · React · Next.js · TypeScript",
     "name": "Ammar Abdulrahman",
     "role": "Building clean, responsive interfaces that feel fast and polished",
-    "bioBefore": "Software Engineer with",
-    "bioHighlight": "3+ years experience",
-    "bioAfter": "in front-end development — adaptable, committed, and always leveling up through real products and thoughtful UI craft.",
+    "bioBefore": "Front-End Engineer with",
+    "bioHighlight": "3 years of production experience",
+    "bioAfter": "in React, Next.js, and TypeScript — shipping accessible interfaces, reusable components, analytics instrumentation, and AI-assisted workflows across travel, recruitment, payments, and more.",
     "downloadCv": "Download CV",
     "letsTalk": "Let's Talk"
   },
@@ -39,19 +39,19 @@
     "clientsValue": "5+ Worldwide",
     "projects": "Projects",
     "projectsValue": "10+ Completed",
-    "description": "Detail-oriented Front End Engineer dedicated to building seamless digital experiences through clean code and innovative solutions. With a solid foundation in software engineering principles and hands-on experience across multiple frameworks, I bring both technical excellence and creative problem-solving to every project.",
+    "description": "Front-End Engineer focused on translating product requirements into accessible, responsive interfaces. Experienced with reusable component patterns, REST API integration, state management (Zustand, Redux, React Query), web analytics (GA4, GTM, Clarity), and AI-assisted development — across travel, recruitment, payments, e-commerce, telecom, QR, and education products.",
     "cta": "Let's Talk"
   },
   "education": {
     "eyebrow": "My academic journey in software engineering",
     "title": "My Education",
     "institution": "Faculty of Information Technology Engineering",
-    "specialization": "Specialized in Software Engineering",
+    "specialization": "Specialization in Software Engineering",
     "period": "Sep 2019 – Sep 2024",
     "location": "Damascus, Syria",
-    "summary": "My academic journey at the Faculty of Information Technology Engineering instilled a systematic approach to software development, emphasizing clean architecture and efficient coding practices that I consistently apply in professional projects — forming the bedrock of my technical expertise.",
+    "summary": "Damascus University degree with coursework in Algorithms, Data Structures, and Software Engineering — grounding professional work in clean architecture and maintainable implementation.",
     "courses": {
-      "algorithm": "Algorithm",
+      "algorithm": "Algorithms",
       "dataStructures": "Data Structures",
       "softwareEngineering": "Software Engineering"
     }
@@ -78,20 +78,20 @@
       ]
     },
     "ui": {
-      "title": "UI Implementation",
+      "title": "UI & Product Craft",
       "items": [
         "Translate Figma designs into pixel-accurate interfaces",
-        "Craft smooth interactions with Framer Motion",
-        "Style with Tailwind, Material UI, or Ant Design",
-        "Ensure consistent branding across pages and states",
+        "Style with Tailwind, Material UI, Ant Design, or shadcn/ui",
+        "Manage state with Zustand, Redux, and React Query",
+        "Validate forms with React Hook Form, Zod, Formik, and Yup",
         "Optimize layouts for desktop, tablet, and mobile"
       ]
     },
     "performance": {
-      "title": "Performance & Delivery",
+      "title": "Analytics, AI & Delivery",
       "items": [
-        "Improve load speed, responsiveness, and Core UX polish",
-        "Set up Git workflows and CI/CD friendly frontends",
+        "Instrument GA4, GTM, and Microsoft Clarity event tracking",
+        "Apply AI-assisted development and prompt engineering workflows",
         "Collaborate in agile sprints with clear communication",
         "Review code and refactor for long-term maintainability",
         "Support deployment, QA fixes, and iterative releases"
@@ -120,5 +120,47 @@
   "footer": {
     "home": "Home",
     "rights": "All rights reserved."
+  },
+  "recruiter": {
+    "trigger": "For Recruiters",
+    "eyebrow": "Hiring brief",
+    "title": "Recruiter Fit Check",
+    "close": "Close recruiter panel",
+    "summary": "Front-End Engineer (React · Next.js · TypeScript) with 3 years shipping production UIs across travel, recruitment, payments, telecom, and education — plus analytics tracking and AI-assisted workflows.",
+    "availabilityLabel": "Availability",
+    "availability": "Open to opportunities",
+    "locationLabel": "Based in",
+    "location": "Damascus · Remote OK",
+    "experienceLabel": "Experience",
+    "experience": "3 years front-end",
+    "languagesLabel": "Languages",
+    "languages": "Arabic · English",
+    "fitLabel": "Role fit score",
+    "fitHint": "Toggle the must-haves for your role — every selected skill is already in Ammar’s toolkit.",
+    "domainsTitle": "Domains shipped",
+    "domains": [
+      "Travel & Booking",
+      "Recruitment",
+      "Payments",
+      "E-commerce",
+      "Telecom",
+      "QR SaaS",
+      "Education"
+    ],
+    "copyBrief": "Copy brief",
+    "downloadCv": "Download CV",
+    "copied": "Hiring brief copied",
+    "brief": "Ammar Abdulrahman — Front-End Engineer (React, Next.js, TypeScript) with 3 years building responsive production apps. Strong in reusable components, REST APIs, Zustand/Redux/React Query, GA4/GTM/Clarity analytics, and AI-assisted development. Domains: travel/booking, recruitment, payments, e-commerce, telecom, QR SaaS, education. Based in Damascus, open to remote/on-site. Portfolio: ammar-abdulrahman.vercel.app | LinkedIn: linkedin.com/in/ammar-abdulrahman | GitHub: github.com/Ammar-Abdulrahman",
+    "requirements": {
+      "react": "React",
+      "next": "Next.js",
+      "typescript": "TypeScript",
+      "responsive": "Responsive UI",
+      "apis": "REST APIs",
+      "state": "State mgmt",
+      "analytics": "GA4 / GTM",
+      "ai": "AI tooling",
+      "remote": "Remote-ready"
+    }
   }
 }

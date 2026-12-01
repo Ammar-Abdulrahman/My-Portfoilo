@@ -1,5 +1,6 @@
 import NavbarPage from "@Pages/Navbar";
 import Navbar from "@Layout/Navbar";
+import RecruiterFit from "@Components/RecruiterFit";
 import About from "./About";
 import Skills from "./Skills";
 import ServicesPage from "./Services";
@@ -24,6 +25,7 @@ const MainPage = () => {
       <Portfolio />
       <ContactUs />
       <Footer />
+      <RecruiterFit />
     </>
   );
 };

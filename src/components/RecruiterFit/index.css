@@ -1,0 +1,289 @@
+.recruiter-fit__trigger {
+  position: fixed;
+  inset-inline-end: clamp(0.75rem, 2.5vw, 1.35rem);
+  bottom: calc(5.25rem + env(safe-area-inset-bottom, 0px));
+  z-index: 80;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.7rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid var(--color-border);
+  background: linear-gradient(135deg, var(--color-primary), var(--color-primary-strong));
+  color: var(--btn-primary-text);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 650;
+  box-shadow: var(--shadow-soft);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.recruiter-fit__trigger:hover {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.recruiter-fit__trigger-icon {
+  font-size: 1rem;
+}
+
+.recruiter-fit__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  background: rgba(4, 10, 12, 0.62);
+  backdrop-filter: blur(6px);
+}
+
+.recruiter-fit__panel {
+  position: fixed;
+  z-index: 95;
+  inset-inline-end: clamp(0.65rem, 2vw, 1.25rem);
+  bottom: clamp(0.85rem, 2vw, 1.35rem);
+  width: min(420px, calc(100vw - 1.3rem));
+  max-height: min(86vh, 720px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border-radius: 1.25rem;
+  border: 1px solid var(--color-border);
+  background:
+    radial-gradient(ellipse 80% 50% at 100% 0%, var(--glow-a), transparent 55%),
+    linear-gradient(165deg, var(--color-card-from), var(--color-card-to));
+  box-shadow: var(--shadow-soft);
+  padding: 1.15rem 1.1rem 1.25rem;
+}
+
+.recruiter-fit__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.recruiter-fit__eyebrow {
+  color: var(--color-primary);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.recruiter-fit__title {
+  color: var(--color-white);
+  font-size: 1.15rem;
+  margin: 0;
+}
+
+.recruiter-fit__close {
+  width: 2.1rem;
+  height: 2.1rem;
+  border-radius: 0.55rem;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-varient);
+  color: var(--color-white);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.recruiter-fit__close:hover {
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.recruiter-fit__summary {
+  color: var(--color-light);
+  font-size: 0.88rem;
+  line-height: 1.55;
+  margin-bottom: 1rem;
+}
+
+.recruiter-fit__meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin-bottom: 1rem;
+}
+
+.recruiter-fit__meta-item {
+  border: 1px solid var(--color-border);
+  border-radius: 0.8rem;
+  padding: 0.65rem 0.7rem;
+  background: rgba(255, 255, 255, 0.03);
+  min-width: 0;
+}
+
+.recruiter-fit__meta-label {
+  display: block;
+  color: var(--color-light);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 0.2rem;
+}
+
+.recruiter-fit__meta-value {
+  color: var(--color-white);
+  font-size: 0.84rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.recruiter-fit__score-block {
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  padding: 0.9rem;
+  margin-bottom: 1rem;
+  background: rgba(0, 0, 0, 0.12);
+}
+
+.recruiter-fit__score-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.65rem;
+}
+
+.recruiter-fit__score-label {
+  color: var(--color-white);
+  font-weight: 600;
+  font-size: 0.92rem;
+}
+
+.recruiter-fit__score-value {
+  color: var(--color-primary);
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.recruiter-fit__meter {
+  height: 0.55rem;
+  border-radius: 999px;
+  background: var(--color-bg-varient);
+  overflow: hidden;
+  margin-bottom: 0.7rem;
+}
+
+.recruiter-fit__meter-fill {
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--color-primary), var(--color-primary-strong));
+  transition: width 280ms ease;
+}
+
+.recruiter-fit__hint {
+  color: var(--color-light);
+  font-size: 0.78rem;
+  margin-bottom: 0.7rem;
+}
+
+.recruiter-fit__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.recruiter-fit__chip {
+  border: 1px solid var(--color-border);
+  background: transparent;
+  color: var(--color-light);
+  border-radius: 999px;
+  padding: 0.38rem 0.7rem;
+  font-size: 0.75rem;
+  font-weight: 550;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.recruiter-fit__chip:hover {
+  border-color: var(--color-primary-varient);
+  color: var(--color-white);
+}
+
+.recruiter-fit__chip.is-active {
+  background: var(--color-primary-soft);
+  border-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.recruiter-fit__domains {
+  margin: 0.95rem 0 1.05rem;
+}
+
+.recruiter-fit__domains h4 {
+  color: var(--color-white);
+  font-size: 0.86rem;
+  margin-bottom: 0.55rem;
+}
+
+.recruiter-fit__domain-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.recruiter-fit__domain {
+  font-size: 0.72rem;
+  color: var(--btn-primary-text);
+  background: var(--color-primary);
+  border-radius: 0.55rem;
+  padding: 0.28rem 0.55rem;
+  font-weight: 600;
+}
+
+.recruiter-fit__actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem;
+}
+
+.recruiter-fit__actions .btn {
+  width: 100%;
+  justify-content: center;
+  padding: 0.7rem 0.75rem;
+  font-size: 0.82rem;
+}
+
+.recruiter-fit__copied {
+  margin-top: 0.65rem;
+  text-align: center;
+  color: var(--color-primary);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+@media screen and (max-width: 1180px) {
+  .recruiter-fit__trigger {
+    bottom: calc(5.5rem + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .recruiter-fit__trigger {
+    inset-inline-end: 0.7rem;
+    bottom: calc(4.85rem + env(safe-area-inset-bottom, 0px));
+    padding: 0.62rem 0.8rem;
+    font-size: 0.75rem;
+  }
+
+  .recruiter-fit__panel {
+    inset-inline: 0.65rem;
+    width: auto;
+    bottom: calc(4.5rem + env(safe-area-inset-bottom, 0px));
+    max-height: min(78vh, 640px);
+  }
+
+  .recruiter-fit__meta {
+    grid-template-columns: 1fr;
+  }
+
+  .recruiter-fit__actions {
+    grid-template-columns: 1fr;
+  }
+}

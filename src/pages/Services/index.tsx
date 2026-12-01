@@ -44,7 +44,7 @@ const ServicesPage = () => {
             key={service.title}
             className="service"
             variants={scaleIn}
-            whileHover={{ y: -6 }}
+            whileHover={{ y: -2 }}
           >
             <div className="service__head">
               <h3>{service.title}</h3>

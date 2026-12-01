@@ -81,7 +81,11 @@ const BannerPage = () => {
           </motion.p>
 
           <motion.div className="cta" variants={fadeUp}>
-            <a className="btn" href={MyCv} download>
+            <a
+              className="btn"
+              href={MyCv}
+              download="Ammar_Abdulrahman_Resume.pdf"
+            >
               {t("banner.downloadCv")}
             </a>
             <a className="btn btn-primary" href="#contact">
@@ -103,8 +107,8 @@ const BannerPage = () => {
                 rel="noreferrer"
                 aria-label={label}
                 variants={fadeUp}
-                whileHover={{ y: -3, scale: 1.06 }}
-                whileTap={{ scale: 0.96 }}
+                whileHover={{ y: -2, scale: 1.03 }}
+                whileTap={{ scale: 0.98 }}
               >
                 <Icon className="w-5 h-5" />
               </motion.a>

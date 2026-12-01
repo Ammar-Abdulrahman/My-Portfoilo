@@ -29,6 +29,8 @@ html[dir="rtl"] {
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 ::-webkit-scrollbar {
@@ -58,14 +60,23 @@ body {
   background-attachment: fixed;
   color: var(--color-white);
   line-height: 1.7;
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
   transition: background 350ms ease, color 350ms ease;
   -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  overflow-x: clip;
+  max-width: 100%;
+  width: 100%;
+  position: relative;
 }
 
 .container {
   width: min(100% - (var(--container-pad) * 2), var(--container-max));
   margin-inline: auto;
+  max-width: 100%;
 }
 
 h1,
@@ -91,6 +102,8 @@ section {
   margin-top: clamp(4rem, 8vw, 7rem);
   padding: 1rem 0 2rem;
   scroll-margin-top: 5.5rem;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 section > h2,
@@ -213,6 +226,12 @@ img {
     animation: none !important;
     transition: none !important;
     scroll-behavior: auto !important;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  body {
+    background-attachment: scroll;
   }
 }
 

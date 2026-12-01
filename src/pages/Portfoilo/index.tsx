@@ -21,7 +21,7 @@ const Portfolio = () => {
       image: FlyChamCover,
       title: "Fly Cham",
       description:
-        "Official website for Fly Cham, a Syrian airline — featuring flight search and booking, destination deals, and a modern passenger experience across routes in the Gulf, Iraq, Turkey, and beyond.",
+        "Customer-facing travel platform supporting flight search, online booking, and dynamic traveler itineraries in a responsive reservation experience.",
       links: [
         {
           label: t("projects.liveDemo"),
@@ -34,7 +34,7 @@ const Portfolio = () => {
       image: FlyChamCareersCover,
       title: "Fly Cham Careers",
       description:
-        "Careers portal for Fly Cham where candidates can search jobs, explore departments such as Pilots and Cabin Crew, and learn about training and professional growth opportunities.",
+        "Recruitment platform for publishing roles and managing candidate journeys, including resume submissions and job applications.",
       links: [
         {
           label: t("projects.liveDemo"),
@@ -47,7 +47,7 @@ const Portfolio = () => {
       image: LocalizersCover,
       title: "The Localizers",
       description:
-        "Corporate platform for The Localizers (ذا لوكالايزرز), a Saudi consultancy specialized in local content — delivering advisory services, secondment & operations, training & knowledge transfer, and AI-powered solutions for government and private sector clients.",
+        "Corporate site for a Saudi consultancy specializing in local content — advisory, secondment, operations, training, knowledge transfer, and AI-powered services for government and private clients.",
       links: [
         {
           label: t("projects.liveDemo"),
@@ -154,7 +154,7 @@ const Portfolio = () => {
             key={project.title}
             className="portfolio__item"
             variants={scaleIn}
-            whileHover={{ y: -6 }}
+            whileHover={{ y: -2 }}
           >
             <div className="portfolio__item-image">
               <img src={project.image} alt={project.title} />

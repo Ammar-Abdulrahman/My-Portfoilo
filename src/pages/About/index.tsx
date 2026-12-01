@@ -60,7 +60,7 @@ const About = () => {
                 key={title}
                 className="about__card"
                 variants={scaleIn}
-                whileHover={{ y: -6 }}
+                whileHover={{ y: -2 }}
               >
                 <div className="about__icon-container">
                   <Icon className="about__icon" />
@@ -77,8 +77,8 @@ const About = () => {
             href="#contact"
             className="btn btn-primary"
             variants={fadeUp}
-            whileHover={{ scale: 1.03 }}
-            whileTap={{ scale: 0.98 }}
+            whileHover={{ scale: 1.015 }}
+            whileTap={{ scale: 0.99 }}
           >
             {t("about.cta")}
           </motion.a>

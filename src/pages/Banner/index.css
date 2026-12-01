@@ -43,6 +43,7 @@
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   align-items: center;
   gap: clamp(1.25rem, 3vw, 2.5rem);
+  max-width: 100%;
 }
 
 .banner__copy {
@@ -152,19 +153,20 @@
   transform: translate(-50%, -50%);
   z-index: 1;
   pointer-events: none;
-  width: 115%;
-  height: 115%;
-  animation: float 6s ease-in-out infinite;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  animation: float 9s ease-in-out infinite;
   opacity: 0.95;
 }
 
 @keyframes float {
   0%,
   100% {
-    transform: translate(-50%, -50%) scale(1) rotate(-5deg);
+    transform: translate(-50%, -50%) scale(1) rotate(-2deg);
   }
   50% {
-    transform: translate(-50%, -52%) scale(1.05) rotate(5deg);
+    transform: translate(-50%, -51%) scale(1.02) rotate(2deg);
   }
 }
 
@@ -172,11 +174,11 @@
   0%,
   100% {
     transform: scale(1);
-    opacity: 0.75;
+    opacity: 0.7;
   }
   50% {
-    transform: scale(1.12);
-    opacity: 1;
+    transform: scale(1.05);
+    opacity: 0.9;
   }
 }
 

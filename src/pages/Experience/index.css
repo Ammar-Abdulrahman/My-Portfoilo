@@ -11,6 +11,7 @@
   flex-direction: column;
   gap: clamp(1rem, 2.5vw, 1.5rem);
   padding: clamp(0.25rem, 1.5vw, 1rem);
+  overflow: hidden;
 }
 
 .experience__spine {
