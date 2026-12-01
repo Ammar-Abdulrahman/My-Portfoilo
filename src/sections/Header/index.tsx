@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import Cta from "./components/Cta";
 import HeaderSocial from "./components/HeaderSocial";
 import ammar from "@Assets/images/carton6.png";
+import { assetSrc } from "@Utils/asset";
 import "./styles/index.css";
 
 const HeaderPage = () => {
@@ -43,7 +44,7 @@ const HeaderPage = () => {
         <HeaderSocial />
 
         <div className="me">
-          <img src={ammar} alt="Ammar Abdulrahman" />
+          <img src={assetSrc(ammar)} alt="Ammar Abdulrahman" />
         </div>
 
         <motion.a

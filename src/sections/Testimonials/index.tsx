@@ -1,5 +1,6 @@
 import "./index.css";
-import imagee from "@Assets/images/avatar.png"
+import imagee from "@Assets/images/avatar.png";
+import { assetSrc } from "@Utils/asset";
 
 const Testimonials = () => {
   return (
@@ -10,7 +11,7 @@ const Testimonials = () => {
       <div className="container test__container">
         <article className="test">
           <div className="client__avatar">
-            <img src={imagee} />
+            <img src={assetSrc(imagee)} alt="Client avatar" />
           </div>
           <h5 className="client__name">Ernast Archiever</h5>
           <small className="client__review">
@@ -23,7 +24,7 @@ const Testimonials = () => {
 
         <article className="test">
           <div className="client__avatar">
-            <img src={imagee} />
+            <img src={assetSrc(imagee)} alt="Client avatar" />
           </div>
           <h5 className="client__name">Ernast Archiever</h5>
           <small className="client__review">
@@ -36,7 +37,7 @@ const Testimonials = () => {
 
         <article className="test">
           <div className="client__avatar">
-            <img src={imagee} />
+            <img src={assetSrc(imagee)} alt="Client avatar" />
           </div>
           <h5 className="client__name">Ernast Archiever</h5>
           <small className="client__review">

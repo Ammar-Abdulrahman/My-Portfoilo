@@ -6,6 +6,7 @@ import ammar from "@Assets/images/carton6.png";
 import { motion } from "framer-motion";
 import SectionHeader from "@Components/SectionHeader";
 import { useTranslation } from "react-i18next";
+import { assetSrc } from "@Utils/asset";
 import {
   fadeUp,
   scaleIn,
@@ -50,7 +51,7 @@ const About = () => {
         <div className="about__container">
           <motion.div className="about__me" variants={slideFromLeft}>
             <div className="about__me-image">
-              <img src={ammar} alt={t("about.title")} />
+              <img src={assetSrc(ammar)} alt={t("about.title")} />
             </div>
           </motion.div>
 

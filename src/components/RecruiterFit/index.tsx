@@ -1,11 +1,14 @@
+"use client";
+
 import { useEffect, useMemo, useState } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { HiOutlineBriefcase } from "react-icons/hi2";
 import { IoClose } from "react-icons/io5";
-import MyCv from "@Assets/files/Ammar Abdulrahman Resume.pdf";
 import "./index.css";
+
+const CV_URL = "/files/Ammar_Abdulrahman_Resume.pdf";
 
 const REQUIREMENT_IDS = [
   "react",
@@ -23,6 +26,7 @@ type RequirementId = (typeof REQUIREMENT_IDS)[number];
 
 const RecruiterFit = () => {
   const { t, i18n } = useTranslation();
+  const [mounted, setMounted] = useState(false);
   const [open, setOpen] = useState(false);
   const [copied, setCopied] = useState(false);
   const [selected, setSelected] = useState<RequirementId[]>([
@@ -30,6 +34,10 @@ const RecruiterFit = () => {
     "typescript",
     "responsive",
   ]);
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
 
   const score = useMemo(() => {
     if (selected.length === 0) return 0;
@@ -92,30 +100,31 @@ const RecruiterFit = () => {
         {t("recruiter.trigger")}
       </button>
 
-      {createPortal(
-        <AnimatePresence>
-          {open && (
-            <>
-              <motion.div
-                className="recruiter-fit__backdrop"
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: 0.2 }}
-                onClick={() => setOpen(false)}
-              />
+      {mounted &&
+        createPortal(
+          <AnimatePresence>
+            {open && (
+              <>
+                <motion.div
+                  className="recruiter-fit__backdrop"
+                  initial={{ opacity: 0 }}
+                  animate={{ opacity: 1 }}
+                  exit={{ opacity: 0 }}
+                  transition={{ duration: 0.2 }}
+                  onClick={() => setOpen(false)}
+                />
 
-              <motion.aside
-                className="recruiter-fit__panel"
-                role="dialog"
-                aria-modal="true"
-                aria-label={t("recruiter.title")}
-                initial={{ opacity: 0, y: 18, scale: 0.98 }}
-                animate={{ opacity: 1, y: 0, scale: 1 }}
-                exit={{ opacity: 0, y: 12, scale: 0.98 }}
-                transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
-                dir={i18n.dir()}
-              >
+                <motion.aside
+                  className="recruiter-fit__panel"
+                  role="dialog"
+                  aria-modal="true"
+                  aria-label={t("recruiter.title")}
+                  initial={{ opacity: 0, y: 18, scale: 0.98 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  exit={{ opacity: 0, y: 12, scale: 0.98 }}
+                  transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+                  dir={i18n.dir()}
+                >
                 <div className="recruiter-fit__header">
                   <div>
                     <p className="recruiter-fit__eyebrow">
@@ -226,7 +235,7 @@ const RecruiterFit = () => {
                   </button>
                   <a
                     className="btn btn-primary"
-                    href={MyCv}
+                    href={CV_URL}
                     download="Ammar_Abdulrahman_Resume.pdf"
                   >
                     {t("recruiter.downloadCv")}

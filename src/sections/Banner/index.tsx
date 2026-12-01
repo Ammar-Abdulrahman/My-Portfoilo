@@ -1,5 +1,6 @@
-import MyCv from "@Assets/files/Ammar Abdulrahman Resume.pdf";
 import ammar from "@Assets/images/carton6.png";
+
+const CV_URL = "/files/Ammar_Abdulrahman_Resume.pdf";
 import "./index.css";
 import { BsLinkedin } from "react-icons/bs";
 import { FaGithub } from "react-icons/fa";
@@ -8,6 +9,7 @@ import { FiInstagram } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
+import { assetSrc } from "@Utils/asset";
 import {
   fadeUp,
   slideFromLeft,
@@ -83,7 +85,7 @@ const BannerPage = () => {
           <motion.div className="cta" variants={fadeUp}>
             <a
               className="btn"
-              href={MyCv}
+              href={CV_URL}
               download="Ammar_Abdulrahman_Resume.pdf"
             >
               {t("banner.downloadCv")}
@@ -123,7 +125,7 @@ const BannerPage = () => {
           animate="visible"
         >
           <div className="image">
-            <img src={ammar} alt={t("banner.name")} />
+            <img src={assetSrc(ammar)} alt={t("banner.name")} />
           </div>
           <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
             <defs>

@@ -14,12 +14,13 @@ import {
 import { motion } from "framer-motion";
 import SectionHeader from "@Components/SectionHeader";
 import { useTranslation } from "react-i18next";
+import { assetSrc, type ImageAsset } from "@Utils/asset";
 import { scaleIn, staggerContainer, viewportOnce } from "@Utils/motion";
 import type { IconType } from "react-icons";
 
 type ExperienceItem = {
   icon: IconType;
-  logo: string;
+  logo: ImageAsset;
   company: string;
   role: string;
   period: string;
@@ -148,7 +149,7 @@ const Experience = () => {
 
               <div className="experience__header">
                 <img
-                  src={item.logo}
+                  src={assetSrc(item.logo)}
                   alt={`${item.company} logo`}
                   className="experience__logo"
                 />

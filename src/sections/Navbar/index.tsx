@@ -3,6 +3,7 @@ import ammar from "@Assets/images/carton6.png";
 import { motion, AnimatePresence } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import PreferenceControls from "@Components/PreferenceControls";
+import { assetSrc } from "@Utils/asset";
 import "./index.css";
 
 const Navbar = () => {
@@ -70,7 +71,7 @@ const Navbar = () => {
           onClick={() => handleNav("#home")}
         >
           <div className="navbar__avatar">
-            <img src={ammar} alt={t("nav.brand")} />
+            <img src={assetSrc(ammar)} alt={t("nav.brand")} />
           </div>
           <span>{t("nav.brand")}</span>
         </a>

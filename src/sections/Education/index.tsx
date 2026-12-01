@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { RiGraduationCapFill } from "react-icons/ri";
 import SectionHeader from "@Components/SectionHeader";
 import { useTranslation } from "react-i18next";
+import { assetSrc } from "@Utils/asset";
 import { fadeUp, scaleIn, staggerContainer, viewportOnce } from "@Utils/motion";
 
 const EducationSection = () => {
@@ -39,7 +40,7 @@ const EducationSection = () => {
 
           <div className="education__header">
             <img
-              src={universityLogo}
+              src={assetSrc(universityLogo)}
               alt={t("education.institution")}
               className="education__logo"
             />

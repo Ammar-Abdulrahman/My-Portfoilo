@@ -1,13 +1,3 @@
-import MainPage from "@Pages/index";
-import { ThemeProvider } from "@Context/ThemeContext";
-import "@Localization/i18n";
+"use client";
 
-const App = () => {
-  return (
-    <ThemeProvider>
-      <MainPage />
-    </ThemeProvider>
-  );
-};
-
-export default App;
+export { default } from "@Components/Providers";

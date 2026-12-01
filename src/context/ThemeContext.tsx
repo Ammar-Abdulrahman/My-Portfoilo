@@ -1,3 +1,5 @@
+"use client";
+
 import {
   createContext,
   useCallback,
@@ -46,36 +48,34 @@ const applyThemeAttrs = (palette: Palette, mode: Mode) => {
 };
 
 export const ThemeProvider = ({ children }: { children: ReactNode }) => {
-  const [{ palette, mode }, setTheme] = useState(() => {
-    const initial = getStoredTheme();
-    applyThemeAttrs(initial.palette, initial.mode);
-    return initial;
-  });
+  const [palette, setPaletteState] = useState<Palette>("blue");
+  const [mode, setModeState] = useState<Mode>("dark");
+
+  useEffect(() => {
+    const stored = getStoredTheme();
+    setPaletteState(stored.palette);
+    setModeState(stored.mode);
+    applyThemeAttrs(stored.palette, stored.mode);
+  }, []);
 
   useEffect(() => {
     applyThemeAttrs(palette, mode);
   }, [palette, mode]);
 
   const setPalette = useCallback((next: Palette) => {
-    setTheme((prev) => ({ ...prev, palette: next }));
+    setPaletteState(next);
   }, []);
 
   const setMode = useCallback((next: Mode) => {
-    setTheme((prev) => ({ ...prev, mode: next }));
+    setModeState(next);
   }, []);
 
   const toggleMode = useCallback(() => {
-    setTheme((prev) => ({
-      ...prev,
-      mode: prev.mode === "dark" ? "light" : "dark",
-    }));
+    setModeState((prev) => (prev === "dark" ? "light" : "dark"));
   }, []);
 
   const togglePalette = useCallback(() => {
-    setTheme((prev) => ({
-      ...prev,
-      palette: prev.palette === "blue" ? "green" : "blue",
-    }));
+    setPaletteState((prev) => (prev === "blue" ? "green" : "blue"));
   }, []);
 
   const value = useMemo(
@@ -87,7 +87,7 @@ export const ThemeProvider = ({ children }: { children: ReactNode }) => {
       toggleMode,
       togglePalette,
     }),
-    [palette, mode, setPalette, setMode, toggleMode, togglePalette]
+    [palette, mode, setPalette, setMode, toggleMode, togglePalette],
   );
 
   return (

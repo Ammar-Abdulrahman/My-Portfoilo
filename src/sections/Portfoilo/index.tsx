@@ -11,6 +11,7 @@ import XboxCover from "@Assets/projects/xbox.png";
 import { motion } from "framer-motion";
 import SectionHeader from "@Components/SectionHeader";
 import { useTranslation } from "react-i18next";
+import { assetSrc } from "@Utils/asset";
 import { scaleIn, staggerContainer, viewportOnce } from "@Utils/motion";
 
 const Portfolio = () => {
@@ -157,7 +158,7 @@ const Portfolio = () => {
             whileHover={{ y: -2 }}
           >
             <div className="portfolio__item-image">
-              <img src={project.image} alt={project.title} />
+              <img src={assetSrc(project.image)} alt={project.title} />
             </div>
             <h3>{project.title}</h3>
             <p>{project.description}</p>
