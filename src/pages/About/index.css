@@ -132,6 +132,7 @@
   }
 
   .about__me {
+    display: grid;
     width: min(210px, 48%);
     max-width: 210px;
     margin: 0 auto;
@@ -140,17 +141,19 @@
   .about__content {
     text-align: center;
     width: 100%;
+    max-width: 42rem;
     align-items: center;
+    margin-inline: auto;
   }
 
   .about__cards {
     width: 100%;
-    max-width: 40rem;
+    max-width: 36rem;
   }
 
   .about__content p {
     margin: 1.25rem auto 1.6rem;
-    max-width: 40rem;
+    max-width: 34rem;
   }
 }
 
@@ -162,6 +165,10 @@
 
   .about__me-image {
     transform: rotate(6deg);
+  }
+
+  .about__content {
+    max-width: 100%;
   }
 
   .about__card {
