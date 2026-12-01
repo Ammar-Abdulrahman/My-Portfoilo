@@ -3,8 +3,6 @@
   grid-template-columns: minmax(220px, 30%) minmax(0, 1fr);
   gap: clamp(1.5rem, 5vw, 8%);
   align-items: center;
-  width: 100%;
-  max-width: 100%;
   overflow: hidden;
 }
 
@@ -124,7 +122,7 @@
   }
 }
 
-@media screen and (max-width: 900px) {
+@media screen and (max-width: 768px) {
   .about__container {
     grid-template-columns: 1fr;
     gap: 1.5rem;
@@ -132,28 +130,20 @@
   }
 
   .about__me {
-    display: grid;
-    width: min(210px, 48%);
-    max-width: 210px;
+    width: min(200px, 50%);
+    max-width: 200px;
     margin: 0 auto;
   }
 
   .about__content {
     text-align: center;
     width: 100%;
-    max-width: 42rem;
     align-items: center;
-    margin-inline: auto;
-  }
-
-  .about__cards {
-    width: 100%;
-    max-width: 36rem;
   }
 
   .about__content p {
     margin: 1.25rem auto 1.6rem;
-    max-width: 34rem;
+    max-width: 40rem;
   }
 }
 
@@ -165,10 +155,6 @@
 
   .about__me-image {
     transform: rotate(6deg);
-  }
-
-  .about__content {
-    max-width: 100%;
   }
 
   .about__card {

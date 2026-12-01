@@ -121,33 +121,35 @@ const Skills = () => {
     >
       <SectionHeader eyebrow={t("skills.eyebrow")} title={t("skills.title")} />
 
-      <div className="container skills__container">
-        {skillGroups.map((group) => {
-          const Icon = group.icon;
-          return (
-            <motion.div
-              key={group.title}
-              className="skills__backend"
-              variants={scaleIn}
-              whileHover={{ y: -3 }}
-            >
-              <div className="skills__icon-container">
-                <Icon className="skills__icon" />
-              </div>
-              <h3>{group.title}</h3>
-              <div className="skills__content">
-                {group.items.map((item) => (
-                  <article key={item} className="skills__details">
-                    <TbPointFilled className="skills__details-icon" />
-                    <div>
-                      <h4>{item}</h4>
-                    </div>
-                  </article>
-                ))}
-              </div>
-            </motion.div>
-          );
-        })}
+      <div className="container">
+        <div className="skills__container">
+          {skillGroups.map((group) => {
+            const Icon = group.icon;
+            return (
+              <motion.div
+                key={group.title}
+                className="skills__backend"
+                variants={scaleIn}
+                whileHover={{ y: -3 }}
+              >
+                <div className="skills__icon-container">
+                  <Icon className="skills__icon" />
+                </div>
+                <h3>{group.title}</h3>
+                <div className="skills__content">
+                  {group.items.map((item) => (
+                    <article key={item} className="skills__details">
+                      <TbPointFilled className="skills__details-icon" />
+                      <div>
+                        <h4>{item}</h4>
+                      </div>
+                    </article>
+                  ))}
+                </div>
+              </motion.div>
+            );
+          })}
+        </div>
       </div>
     </motion.section>
   );

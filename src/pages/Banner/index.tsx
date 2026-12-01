@@ -57,7 +57,7 @@ const BannerPage = () => {
       <div className="banner__orb banner__orb--one" aria-hidden="true" />
       <div className="banner__orb banner__orb--two" aria-hidden="true" />
 
-      <div className="banner__grid">
+      <div className="container banner__grid">
         <motion.div
           className="banner__copy"
           variants={staggerContainer}

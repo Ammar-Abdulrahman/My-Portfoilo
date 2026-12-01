@@ -75,8 +75,9 @@ body {
 
 .container {
   width: min(100% - (var(--container-pad) * 2), var(--container-max));
+  max-width: var(--container-max);
   margin-inline: auto;
-  max-width: 100%;
+  box-sizing: border-box;
 }
 
 h1,

@@ -46,43 +46,45 @@ const About = () => {
     >
       <SectionHeader eyebrow={t("about.eyebrow")} title={t("about.title")} />
 
-      <div className="container about__container">
-        <motion.div className="about__me" variants={slideFromLeft}>
-          <div className="about__me-image">
-            <img src={ammar} alt={t("about.title")} />
-          </div>
-        </motion.div>
-
-        <motion.div className="about__content" variants={slideFromRight}>
-          <motion.div className="about__cards" variants={staggerContainer}>
-            {cards.map(({ icon: Icon, title, value }) => (
-              <motion.article
-                key={title}
-                className="about__card"
-                variants={scaleIn}
-                whileHover={{ y: -2 }}
-              >
-                <div className="about__icon-container">
-                  <Icon className="about__icon" />
-                </div>
-                <h5>{title}</h5>
-                <small>{value}</small>
-              </motion.article>
-            ))}
+      <div className="container">
+        <div className="about__container">
+          <motion.div className="about__me" variants={slideFromLeft}>
+            <div className="about__me-image">
+              <img src={ammar} alt={t("about.title")} />
+            </div>
           </motion.div>
 
-          <motion.p variants={fadeUp}>{t("about.description")}</motion.p>
+          <motion.div className="about__content" variants={slideFromRight}>
+            <motion.div className="about__cards" variants={staggerContainer}>
+              {cards.map(({ icon: Icon, title, value }) => (
+                <motion.article
+                  key={title}
+                  className="about__card"
+                  variants={scaleIn}
+                  whileHover={{ y: -2 }}
+                >
+                  <div className="about__icon-container">
+                    <Icon className="about__icon" />
+                  </div>
+                  <h5>{title}</h5>
+                  <small>{value}</small>
+                </motion.article>
+              ))}
+            </motion.div>
 
-          <motion.a
-            href="#contact"
-            className="btn btn-primary"
-            variants={fadeUp}
-            whileHover={{ scale: 1.015 }}
-            whileTap={{ scale: 0.99 }}
-          >
-            {t("about.cta")}
-          </motion.a>
-        </motion.div>
+            <motion.p variants={fadeUp}>{t("about.description")}</motion.p>
+
+            <motion.a
+              href="#contact"
+              className="btn btn-primary"
+              variants={fadeUp}
+              whileHover={{ scale: 1.015 }}
+              whileTap={{ scale: 0.99 }}
+            >
+              {t("about.cta")}
+            </motion.a>
+          </motion.div>
+        </div>
       </div>
     </motion.section>
   );

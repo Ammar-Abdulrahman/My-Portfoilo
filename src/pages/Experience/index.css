@@ -6,13 +6,12 @@
 
 .experience__list {
   position: relative;
-  max-width: min(720px, 100%);
+  max-width: 860px;
   display: flex;
   flex-direction: column;
   gap: clamp(1rem, 2.5vw, 1.5rem);
   padding: clamp(0.25rem, 1.5vw, 1rem);
   overflow: hidden;
-  margin-inline: auto;
 }
 
 .experience__spine {
