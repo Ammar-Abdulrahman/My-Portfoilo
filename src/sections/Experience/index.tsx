@@ -63,7 +63,7 @@ const experiences: ExperienceItem[] = [
     logo: LogicDevLogo,
     company: "Logic Development",
     role: "React Developer",
-    period: "Mar 2025 – Jul 2025",
+    period: "Jan 2025 – Jul 2025",
     location: "Damascus, Syria · On-site",
     points: [
       "Developed reusable React components and standardized UI patterns across application screens.",
