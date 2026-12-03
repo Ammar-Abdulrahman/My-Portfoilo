@@ -1,5 +1,3 @@
-"use client";
-
 import NavbarPage from "@Pages/Navbar";
 import Navbar from "@Layout/Navbar";
 import RecruiterFit from "@Components/RecruiterFit";

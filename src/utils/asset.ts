@@ -1,6 +1,4 @@
-import type { StaticImageData } from "next/image";
-
-export type ImageAsset = string | StaticImageData;
+export type ImageAsset = string | { src: string };
 
 export const assetSrc = (asset: ImageAsset) =>
   typeof asset === "string" ? asset : asset.src;

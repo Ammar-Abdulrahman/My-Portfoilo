@@ -1,5 +1,3 @@
-"use client";
-
 import { useTranslation } from "react-i18next";
 
 const CV_URL = "/files/Ammar_Abdulrahman_Resume.pdf";

@@ -11,10 +11,6 @@ node_modules
 # testing
 coverage
 
-# next.js
-.next/
-out/
-
 # production
 build
 dist
@@ -36,7 +32,6 @@ pnpm-debug.log*
 !.env.example
 
 # typescript
-next-env.d.ts
 *.tsbuildinfo
 
 # editor

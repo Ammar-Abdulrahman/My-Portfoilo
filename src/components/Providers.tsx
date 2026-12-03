@@ -1,5 +1,3 @@
-"use client";
-
 import { ThemeProvider } from "@Context/ThemeContext";
 import type { ReactNode } from "react";
 import "@Localization/i18n";

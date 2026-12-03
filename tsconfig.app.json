@@ -1,0 +1,43 @@
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "baseUrl": "./src",
+    "paths": {
+      "@Assets/*": ["assets/*"],
+      "@Components/*": ["components/*"],
+      "@Constants/*": ["constants/*"],
+      "@Context/*": ["context/*"],
+      "@Hooks/*": ["hooks/*"],
+      "@Layout/*": ["layout/*"],
+      "@Localization/*": ["localization/*"],
+      "@Providers/*": ["providers/*"],
+      "@Routes/*": ["routes/*"],
+      "@Services/*": ["services/*"],
+      "@Styles/*": ["styles/*"],
+      "@Types/*": ["types/*"],
+      "@Utils/*": ["utils/*"],
+      "@Enums/*": ["enums/*"],
+      "@Pages/*": ["sections/*"],
+      "@Sections/*": ["sections/*"]
+    },
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "erasableSyntaxOnly": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedSideEffectImports": true
+  },
+  "include": ["src"]
+}

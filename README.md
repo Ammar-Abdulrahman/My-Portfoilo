@@ -1,11 +1,10 @@
 # Ammar Abdulrahman Portfolio
 
-Next.js portfolio for Front-End Engineer Ammar Abdulrahman.
+Vite + React portfolio for Front-End Engineer Ammar Abdulrahman.
 
 ## Stack
 
-- **Next.js** (App Router)
-- **React 19** + TypeScript
+- **Vite** + **React 19** + TypeScript
 - **Tailwind CSS v4**
 - **Framer Motion**
 - **i18next** (EN / AR)
@@ -14,15 +13,13 @@ Next.js portfolio for Front-End Engineer Ammar Abdulrahman.
 
 ```bash
 npm install
-npm run dev      # http://localhost:3000
+npm run dev      # http://localhost:5173
 npm run build
-npm start
+npm run preview
 ```
 
-## Performance notes
+## Notes
 
-- App Router with static prerendering for `/`
-- `next/font` for Outfit, DM Sans, Poppins, Noto Kufi Arabic
-- Optimized package imports for `react-icons` and `framer-motion`
-- Theme/language boot script avoids FOUC
+- Single-page portfolio with hash-section navigation
+- Theme/language boot script in `index.html` avoids FOUC
 - Resume served as a static file from `/public/files`
